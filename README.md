@@ -112,6 +112,41 @@ A desktop-based application developed to support data recording and archiving ac
 
 ---
 
+### 4. Sistem Pencatatan dan Pengarsipan Pengadilan Agama
+
+**Technologies:** Java, Java Swing, NetBeans IDE, MySQL, JDBC, XAMPP
+
+A desktop-based application developed as an academic team project to support administrative data management and document archiving processes in a Religious Court environment.
+
+The application was developed using Java Swing for the graphical user interface and MySQL as the database, with JDBC for database connectivity.
+
+**Key Modules:**
+
+**1. Form Master**
+- Management of case types.
+- Plaintiff and defendant data management.
+- Judge and court clerk data management.
+- Document archive management.
+
+**2. Form Transaction**
+- Case registration management.
+- Court hearing data management.
+- Court decision and verdict records.
+- Document archiving transactions.
+
+**3. Form Reports (Planned Module)**
+- Report module was included in the initial system design but was not implemented in the final application.
+
+**Project Type:** Academic Team Project
+
+**Project Focus:**
+- Desktop application development using Java Swing.
+- Database design and MySQL integration.
+- CRUD operations and relational data management.
+- Document archiving and administrative data processing.
+
+---
+
 ## 🎓 Education
 
 **Universitas Indraprasta PGRI**
